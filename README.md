@@ -1,10 +1,14 @@
 # TorchDoctor AI Studio — Powered by TensorPass AI Connect (by Abhigyan Kumar Singh)
 
 [![Author: Abhigyan Kumar Singh](https://img.shields.io/badge/Author-Abhigyan_Kumar_Singh-0f172a.svg?style=flat-square)](https://mrabhigyan.github.io)
-[![TensorPass AI Connect](https://img.shields.io/badge/TensorPass-AI_Connect_v0.1.30-0284c7.svg?style=flat-square)](https://github.com/tensorpass/aiconnect)
+[![CI](https://github.com/mrabhigyan/torchdoctor-aiconnect/actions/workflows/ci.yml/badge.svg)](https://github.com/mrabhigyan/torchdoctor-aiconnect/actions/workflows/ci.yml)
+[![Live Demo](https://img.shields.io/badge/Live_Studio-mrabhigyan.github.io%2Ftorchdoctor--aiconnect-0284c7.svg?style=flat-square)](https://mrabhigyan.github.io/torchdoctor-aiconnect/)
+[![TensorPass AI Connect](https://img.shields.io/badge/TensorPass-AI_Connect_v0.1.30-0ea5e9.svg?style=flat-square)](https://github.com/tensorpass/aiconnect)
 [![MCP Streamable HTTP](https://img.shields.io/badge/MCP-Stateless_Streamable_HTTP_%2B_SEP--2127-10b981.svg?style=flat-square)](https://modelcontextprotocol.io)
 
 > **Created, Architected & Maintained by [Abhigyan Kumar Singh](https://mrabhigyan.github.io)** ([@mrabhigyan](https://github.com/mrabhigyan)) — AI / ML Systems, GPU Kernel & Security Engineer (`singhabhigyankumar@gmail.com`)
+>
+> **Try it Live in Your Browser (Zero Install):** **[https://mrabhigyan.github.io/torchdoctor-aiconnect/](https://mrabhigyan.github.io/torchdoctor-aiconnect/)** *(connect with AI Wallet or OpenRouter in 1 click)*
 
 **Zero-Key PyTorch, Mixed-Precision LLM, Holdout Leakage & Pickle-RCE Diagnostic Workbench running on each visitor's own AI account.**
 
