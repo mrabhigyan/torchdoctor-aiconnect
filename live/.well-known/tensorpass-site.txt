@@ -1,2 +1,1 @@
-# Replace with your public TensorPass site key for mrabhigyan.github.io
-tensorpass-key=tpk_replace_with_mrabhigyan_site_key
+tensorpass-key=tpk_GAJ1pQyeZiYl_EoZvx1TUJ-J

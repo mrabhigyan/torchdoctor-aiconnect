@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>TorchDoctor AI Studio · Live Zero-Key PyTorch &amp; LLM Auditor on TensorPass AI Connect</title>
   <meta name="description" content="Architected &amp; Built by Abhigyan Kumar Singh (@mrabhigyan) — Live PyTorch autograd, FP16 mixed-precision, holdout-leakage, Pickle-RCE &amp; GPU VRAM workbench powered by TensorPass AI Connect." />
+  <link rel="icon" type="image/svg+xml" href="/icon.svg" />
   <style>
     :root {
       color-scheme: dark;
@@ -158,6 +159,7 @@
       <p class="kicker">Instant Answer Bar (&lt;aiconnect-search&gt; + TorchDoctor Tools)</p>
       <aiconnect-search
         id="td-search"
+        site-key="tpk_GAJ1pQyeZiYl_EoZvx1TUJ-J"
         placeholder="Ask about a TorchDoctor rule (TD001–TD012), FP16 mask overflow, Pickle RCE, or LLM VRAM…"
         suggestions='["Scan the fp16-mla-attention sample and show every silent bug","How much VRAM does a 7B model need for bf16 AdamW training at batch 4 and seq 4096?","List critical ml_security rules and explain TD011"]'
         tool-labels='{"list_rules":"Listing TorchDoctor rules","scan_code":"Scanning Python/PyTorch AST patterns","explain_rule":"Reading rule root-cause & fix","estimate_vram":"Computing GPU VRAM & MLA cache roofline","save_report":"Saving verified triage report"}'
@@ -265,10 +267,11 @@
 
   <aiconnect-chat
     id="td-panel"
+    site-key="tpk_GAJ1pQyeZiYl_EoZvx1TUJ-J"
     variant="panel"
     heading="TorchDoctor AI Assistant"
     launcher-label="TorchDoctor AI"
-    intro="Drop a .py file or pick a question — runs on your own AI Wallet or OpenRouter account with TorchDoctor's 5 diagnostic & VRAM tools."
+    intro="Try 3 free instant AI answers with zero login, or connect your own AI Wallet, TensorPass, or OpenRouter account with TorchDoctor's 5 diagnostic & VRAM tools."
     placeholder="Ask to scan code, explain TD001–TD012, estimate VRAM, or save a triage report…"
     suggestions='["Scan the fp16-mla-attention sample and show every silent bug","How much VRAM does a 7B model need for bf16 AdamW training at batch 4 and seq 4096?","List critical ml_security rules and explain TD011"]'
     tool-labels='{"list_rules":"Listing TorchDoctor rules","scan_code":"Scanning Python/PyTorch AST patterns","explain_rule":"Reading rule root-cause & fix","estimate_vram":"Computing GPU VRAM & MLA cache roofline","save_report":"Saving verified triage report"}'
@@ -281,6 +284,6 @@
   </aiconnect-chat>
 
   <script src="./studio.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1/dist/aiconnect-elements.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1/dist/aiconnect-elements.js" data-site-key="tpk_GAJ1pQyeZiYl_EoZvx1TUJ-J" defer></script>
 </body>
 </html>

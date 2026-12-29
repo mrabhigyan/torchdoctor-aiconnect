@@ -47,9 +47,11 @@ const APPROVAL_POLICY = {
   rules: [{ tool: 'save_report', effect: 'ask' as const }],
 };
 
+const DEFAULT_PUBLIC_SITE_KEY = 'tpk_GAJ1pQyeZiYl_EoZvx1TUJ-J';
+
 function createClient(): AiConnect {
   return new AiConnect({
-    siteKey: process.env.NEXT_PUBLIC_TENSORPASS_SITE_KEY || undefined,
+    siteKey: process.env.NEXT_PUBLIC_TENSORPASS_SITE_KEY || DEFAULT_PUBLIC_SITE_KEY,
     devId: process.env.NEXT_PUBLIC_TENSORPASS_DEV_ID || undefined,
     signInCallback: '/aiconnect/callback',
   });
