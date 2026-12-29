@@ -1,0 +1,32 @@
+{
+  "name": "torchdoctor-aiconnect",
+  "version": "0.1.0",
+  "private": true,
+  "author": "Abhigyan Kumar Singh <singhabhigyankumar@gmail.com> (https://mrabhigyan.github.io)",
+  "license": "Apache-2.0",
+  "description": "Zero-key PyTorch, LLM & ML security diagnostic workbench powered by TensorPass AI Connect, stateless Streamable HTTP MCP tools, and aiconnect.fetch.",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"app/**/*.test.ts\" \"lib/**/*.test.ts\""
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "@tensorpass/aiconnect": "^0.1.30",
+    "@tensorpass/aiconnect-react": "^0.1.30",
+    "next": "^16.5.3",
+    "openai": "^7.53.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.2",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "~6.0.3"
+  }
+}

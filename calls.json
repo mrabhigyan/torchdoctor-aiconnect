@@ -1,0 +1,17 @@
+[
+  { "tool": "list_rules", "args": { "category": "ml_security", "severity": "critical" }, "expect": "results" },
+  { "tool": "scan_code", "args": { "sampleSlug": "fp16-mla-attention" }, "expect": "results" },
+  { "tool": "scan_code", "args": { "code": "" }, "expect": "error" },
+  { "tool": "explain_rule", "args": { "ruleId": "TD011" }, "expect": "results" },
+  { "tool": "explain_rule", "args": { "ruleId": "TD999" }, "expect": "error" },
+  {
+    "tool": "estimate_vram",
+    "args": { "paramsBillions": 7, "precision": "bf16", "mode": "training_adamw", "batchSize": 4, "seqLen": 4096 },
+    "expect": "results"
+  },
+  {
+    "tool": "save_report",
+    "args": { "title": "FP16 & Pickle Audit", "ruleIds": ["TD008", "TD011"], "severity": "critical" },
+    "expect": "results"
+  }
+]

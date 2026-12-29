@@ -1,0 +1,2 @@
+# Replace tpk_your_site_key with the key printed by `npx @tensorpass/aiconnect site-key <domain>`
+tensorpass-key=tpk_replace_with_your_site_key
